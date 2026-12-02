@@ -1,0 +1,21 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "concord-session-start",
+      "trigger": "SessionStart",
+      "action": {
+        "type": "command",
+        "command": "concord hook kiro-session-start"
+      }
+    },
+    {
+      "name": "concord-user-prompt-submit",
+      "trigger": "UserPromptSubmit",
+      "action": {
+        "type": "command",
+        "command": "concord hook kiro-user-prompt-submit"
+      }
+    }
+  ]
+}

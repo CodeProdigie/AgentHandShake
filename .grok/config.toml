@@ -1,0 +1,10 @@
+# concord:mcp-start
+[mcp_servers.concord]
+command = "concord-mcp"
+args = []
+enabled = true
+
+[mcp_servers.concord.env]
+CONCORD_AGENT_KIND = "grok"
+CONCORD_REPO_ROOT = "/Users/t'svideography/Desktop/AgentHandshake"
+# concord:mcp-end
